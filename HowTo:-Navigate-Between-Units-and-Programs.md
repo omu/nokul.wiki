@@ -80,13 +80,13 @@ You can navigate your way between departments with `parent`, `root`, `ancestors`
 
 ### parent
 
-Let's take a look to **Opera Anasanat Dalı**. `parent` will return you the parent unit:
+Let's take a look to **Opera Anasanat Dalı**.
 
 ```ruby
 ArtDiscipline.find(56).parent
 ```
 
-will return you **Sahne Sanatları Bölümü**.
+`parent` will return you **Sahne Sanatları Bölümü**.
 
 ### root
 
@@ -102,9 +102,26 @@ will return you **19 Mayıs Samsun Devlet Konservatuvarı**.
 ArtDiscipline.find(56).root
 ```
 
-will return you an array:
+will return you an array of parents:
 
 ```
 19 Mayıs Samsun Devlet Konservatuvarı
     Sahne Sanatları Bölümü
 ```
+
+### children
+
+Let's take a look to **19 Mayıs Samsun Devlet Konservatuvarı**.
+
+```ruby
+Academy.find(43).children
+```
+
+will return you an array of childrens:
+
+> Ondokuz Mayıs Üniversitesi [University]
+>    19 Mayıs Samsun Devlet Konservatuvarı [Academy]
+>        Müzik Bölümü [Department]
+>        Müzikoloji Bölümü [Department]
+>        Sahne Sanatları Bölümü [Department]
+>
