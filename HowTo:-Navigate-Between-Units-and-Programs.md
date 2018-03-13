@@ -119,9 +119,10 @@ Academy.find(43).children
 
 will return you an array of childrens:
 
-> Ondokuz Mayıs Üniversitesi [University]
->    19 Mayıs Samsun Devlet Konservatuvarı [Academy]
->        Müzik Bölümü [Department]
->        Müzikoloji Bölümü [Department]
->        Sahne Sanatları Bölümü [Department]
->
+<pre>
+Ondokuz Mayıs Üniversitesi [University]
+   19 Mayıs Samsun Devlet Konservatuvarı [Academy]
+       <b>Müzik Bölümü [Department]</b>
+       <b>Müzikoloji Bölümü [Department]</b>
+       <b>Sahne Sanatları Bölümü [Department]</b>
+</pre>
