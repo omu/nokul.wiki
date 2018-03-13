@@ -1,1 +1,1 @@
-`Unit` and `Program` models use
+`Unit` model uses `Single Table Inheritance (STI)` and `[ancestry](https://github.com/stefankroes/ancestry)`
