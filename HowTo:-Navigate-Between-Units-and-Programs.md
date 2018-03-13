@@ -182,4 +182,122 @@ Ondokuz Mayıs Üniversitesi [University]
 
 ### subtree
 
+```ruby
+academy = Academy.find(43) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy.subtree
+```
+
+will return an array of sub-units, **including** the main unit:
+
+<pre>
+Ondokuz Mayıs Üniversitesi [University]
+    <i><b>19 Mayıs Samsun Devlet Konservatuvarı</i></b> [Academy]
+        <b>Müzik Bölümü</b> [Department]
+            <b>Geleneksel Türk Müzikleri Anabilim Dalı</b> [ScienceDiscipline]
+            <b>Kompozisyon ve Orkestra Şefliği Anasanat Dalı</b> [ArtDiscipline]
+            <b>Üflemeli ve Vurmalı Çalgılar Anasanat Dalı</b> [ArtDiscipline]
+        <b>Sahne Sanatları Bölümü</b> [Department]
+            <b>Bale Anasanat Dalı</b> [ArtDiscipline]
+            <b>Opera Anasanat Dalı</b> [ArtDiscipline]
+</pre>
+
 ### descendants
+
+```ruby
+academy = Academy.find(43) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy.subtree
+```
+
+will return an array of sub-units, **exluding** the main unit:
+
+<pre>
+Ondokuz Mayıs Üniversitesi [University]
+    <i>19 Mayıs Samsun Devlet Konservatuvarı</i> [Academy]
+        <b>Müzik Bölümü</b> [Department]
+            <b>Geleneksel Türk Müzikleri Anabilim Dalı</b> [ScienceDiscipline]
+            <b>Kompozisyon ve Orkestra Şefliği Anasanat Dalı</b> [ArtDiscipline]
+            <b>Üflemeli ve Vurmalı Çalgılar Anasanat Dalı</b> [ArtDiscipline]
+        <b>Sahne Sanatları Bölümü</b> [Department]
+            <b>Bale Anasanat Dalı</b> [ArtDiscipline]
+            <b>Opera Anasanat Dalı</b> [ArtDiscipline]
+</pre>
+
+See [ancestry document]( for more details and other helpers.
+
+## Navigating Between Units and Programs
+
+- Returns **all programs** of an institute:
+
+```ruby
+Faculty.find(158).programs
+```
+
+- Returns **all doctoral programs** of an institute:
+
+```ruby
+Institute.last.doctoral_programs
+```
+
+- Returns **all undergraduate programs** of a faculty:
+
+```ruby
+Faculty.find(158).undergraduate_programs
+```
+
+- Or you can directly communicate with children classes such as Faculty and Department:
+
+```ruby
+Department.find_by(status: 1).master_programs
+VocationalSchool.last.undergraduate_programs
+...
+```
+
+- Here is a tree-like department structure:
+
+<pre>
+Fen Bilimleri Enstitüsü
+    Adli Bilimler [MasterProgram]
+    Bahçe Bitkileri [DoctoralProgram]
+Eğitim Fakültesi
+    Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü [Department]
+        Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı [ScienceDiscipline]
+            Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Programı [UndergraduateProgram]
+    Matematik ve Fen Bilimleri Eğitimi Bölümü [Department]
+        Biyoloji Öğretmenliği Programı [UndergraduateProgram]
+</pre>
+
+```ruby
+Institute.find(200).programs
+```
+
+will return:
+
+<pre>
+<i>Fen Bilimleri Enstitüsü</i>
+    <b>Adli Bilimler</b> [MasterProgram]
+    <b>Bahçe Bitkileri</b> [DoctoralProgram]
+</pre>
+
+```ruby
+Institute.find(200).master_programs
+```
+
+will return:
+
+<pre>
+<i>Fen Bilimleri Enstitüsü</i>
+    <b>Adli Bilimler</b> [MasterProgram]
+</pre>
+
+```ruby
+Department.find(159).programs
+```
+
+will return:
+
+<pre>
+Eğitim Fakültesi
+    <i>Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü</i> [Department]
+        Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı [ScienceDiscipline]
+            <b>Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Programı</b> [UndergraduateProgram]
+</pre>
