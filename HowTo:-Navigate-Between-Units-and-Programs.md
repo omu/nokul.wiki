@@ -2,7 +2,7 @@
 
 `Unit` model uses `Single Table Inheritance (STI)` and [ancestry](https://github.com/stefankroes/ancestry) together. `Program` model uses `Single Table Inheritance (STI)`.
 
-**Ancestor classes of Unit model** can be listed as follows:
+**Children classes of Unit model** can be listed as follows:
 
 - Faculty
 - Institute
@@ -16,7 +16,7 @@
 - Rectorship
 - ResearchCenter
 
-**Ancestor classes of Program model** can be listed as follows:
+**Children classes of Program model** can be listed as follows:
 
 - UndergraduateProgram
 - MasterProgram
@@ -42,14 +42,14 @@ University.last.faculties
 - Same logic can be applied to other departments:
 
 ```ruby
+University.last.faculties
 University.last.departments
 University.last.research_centers
 University.last.disciplines
-University.last.science_disciplines
 ...
 ```
 
-- Or you can directly communicate with ancestor classes such as Faculty and Department:
+- Or you can directly communicate with children classes such as Faculty and Department:
 
 ```ruby
 Faculty.all
@@ -59,3 +59,15 @@ VocationalSchool.last
 ...
 ```
 
+Here is a tree-like department structure:
+
+```
+ONDOKUZ MAYIS ÜNİVERSİTESİ (University)
+    19 MAYIS SAMSUN DEVLET KONSERVATUVARI (Academy)
+        MÜZİK BÖLÜMÜ (Department)
+            GELENEKSEL TÜRK MÜZİKLERİ ANABİLİM DALI (ScienceDiscipline)
+            KOMPOZİSYON VE ORKESTRA ŞEFLİĞİ ANASANAT DALI (ArtDiscipline)
+            PİYANO ANASANAT DALI (ArtDiscipline)
+            YAYLI ÇALGILAR ANASANAT DALI (ArtDiscipline)
+            ÜFLEMELİ VE VURMALI ÇALGILAR ANASANAT DALI (ArtDiscipline)
+```
