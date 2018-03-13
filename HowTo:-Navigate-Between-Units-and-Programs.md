@@ -102,4 +102,9 @@ will return you **19 MAYIS SAMSUN DEVLET KONSERVATUVARI**.
 ArtDiscipline.find(56).root
 ```
 
-will return you an array including **SAHNE SANATLARI BÖLÜMÜ** and **19 MAYIS SAMSUN DEVLET KONSERVATUVARI**.
+will return you an array:
+
+```
+19 MAYIS SAMSUN DEVLET KONSERVATUVARI
+    SAHNE SANATLARI BÖLÜMÜ
+```
