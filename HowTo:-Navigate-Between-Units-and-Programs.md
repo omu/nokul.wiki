@@ -78,10 +78,11 @@ You can navigate your way between departments with `parent`, `root`, `ancestors`
 ### parent
 
 ```ruby
-ArtDiscipline.find(56).parent
+discipline = ArtDiscipline.find(56) # Opera Anasanat Dalı
+discipline.parent
 ```
 
-`parent` will return you:
+will return the parent unit:
 
 <pre>
 Ondokuz Mayıs Üniversitesi [University]
@@ -98,10 +99,11 @@ Ondokuz Mayıs Üniversitesi [University]
 ### root
 
 ```ruby
-ArtDiscipline.find(56).root
+discipline = ArtDiscipline.find(56) # Opera Anasanat Dalı
+discipline.root
 ```
 
-will return you:
+will return the root unit:
 
 <pre>
 Ondokuz Mayıs Üniversitesi [University]
@@ -118,10 +120,11 @@ Ondokuz Mayıs Üniversitesi [University]
 ### ancestors
 
 ```ruby
-ArtDiscipline.find(56).root
+discipline = ArtDiscipline.find(56) # Opera Anasanat Dalı
+discipline.ancestors
 ```
 
-will return you an array of parents:
+will return an array of parents:
 
 <pre>
 Ondokuz Mayıs Üniversitesi [University]
@@ -138,10 +141,11 @@ Ondokuz Mayıs Üniversitesi [University]
 ### children
 
 ```ruby
-Academy.find(43).children
+academy = Academy.find(43) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy.children
 ```
 
-will return you an array of childrens:
+will return an array of children:
 
 <pre>
 Ondokuz Mayıs Üniversitesi [University]
@@ -158,10 +162,11 @@ Ondokuz Mayıs Üniversitesi [University]
 ### siblings
 
 ```ruby
-ArtDiscipline.find(56).siblings
+discipline = ArtDiscipline.find(56) # Opera Anasanat Dalı
+discipline.siblings
 ```
 
-will return you an array of siblings:
+will return an array of siblings:
 
 <pre>
 Ondokuz Mayıs Üniversitesi [University]
