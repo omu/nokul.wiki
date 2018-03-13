@@ -1,6 +1,8 @@
+# Unit and Program Model Structure
+
 `Unit` model uses `Single Table Inheritance (STI)` and [ancestry](https://github.com/stefankroes/ancestry) together. `Program` model uses `Single Table Inheritance (STI)`.
 
-Here are the ancestor classes of Unit model:
+**Ancestor classes of Unit model** can be listed as follows:
 
 - Faculty
 - Institute
@@ -13,3 +15,15 @@ Here are the ancestor classes of Unit model:
 - Discipline
 - Rectorship
 - ResearchCenter
+
+**Ancestor classes of Program model** can be listed as follows:
+
+- UndergraduateProgram
+- MasterProgram
+- DoctoralProgram
+- InterdisciplinaryMasterProgram
+- InterdisciplinaryDoctoralProgram
+- ProficiencyInArtProgram
+
+# Navigating Between Units
+
