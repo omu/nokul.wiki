@@ -25,7 +25,7 @@
 - InterdisciplinaryDoctoralProgram
 - ProficiencyInArtProgram
 
-# Navigating Between Units
+## Navigating Between Units
 
 - Returns **all units** (faculties, departments, disciplines, everything) of a university:
 
@@ -80,25 +80,26 @@ You can navigate your way between departments with `parent`, `root`, `ancestors`
 
 ### parent
 
-Let's take a look to **OPERA ANASANAT DALI (ArtDiscipline)**. `parent` will return you the parent unit:
+Let's take a look to **OPERA ANASANAT DALI**. `parent` will return you the parent unit:
 
 ```ruby
-> ArtDiscipline.find(56).parent
+ArtDiscipline.find(56).parent
 ```
 
-will return you this:
+will return you **SAHNE SANATLARI BÖLÜMÜ**.
 
+### root
+
+```ruby
+ArtDiscipline.find(56).root
 ```
-ONDOKUZ MAYIS ÜNİVERSİTESİ (University)
-    19 MAYIS SAMSUN DEVLET KONSERVATUVARI (Academy)
-        MÜZİK BÖLÜMÜ (Department)
-            GELENEKSEL TÜRK MÜZİKLERİ ANABİLİM DALI (ScienceDiscipline)
-            KOMPOZİSYON VE ORKESTRA ŞEFLİĞİ ANASANAT DALI (ArtDiscipline)
-            ÜFLEMELİ VE VURMALI ÇALGILAR ANASANAT DALI (ArtDiscipline)
-        MÜZİKOLOJİ BÖLÜMÜ (Department)
-            GELENEKSEL VE MODAL MÜZİK ANASANAT DALI (ArtDiscipline)
-            GENEL MÜZİKOLOJİ ANASANAT DALI (ArtDiscipline)
-        **SAHNE SANATLARI BÖLÜMÜ (Department)**
-            BALE ANASANAT DALI (ArtDiscipline)
-            OPERA ANASANAT DALI (ArtDiscipline)
+
+will return you **19 MAYIS SAMSUN DEVLET KONSERVATUVARI**.
+
+### ancestors
+
+```ruby
+ArtDiscipline.find(56).root
 ```
+
+will return you an array including **SAHNE SANATLARI BÖLÜMÜ** and **19 MAYIS SAMSUN DEVLET KONSERVATUVARI**.
