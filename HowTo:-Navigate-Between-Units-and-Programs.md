@@ -67,7 +67,38 @@ ONDOKUZ MAYIS ÜNİVERSİTESİ (University)
         MÜZİK BÖLÜMÜ (Department)
             GELENEKSEL TÜRK MÜZİKLERİ ANABİLİM DALI (ScienceDiscipline)
             KOMPOZİSYON VE ORKESTRA ŞEFLİĞİ ANASANAT DALI (ArtDiscipline)
-            PİYANO ANASANAT DALI (ArtDiscipline)
-            YAYLI ÇALGILAR ANASANAT DALI (ArtDiscipline)
             ÜFLEMELİ VE VURMALI ÇALGILAR ANASANAT DALI (ArtDiscipline)
+        MÜZİKOLOJİ BÖLÜMÜ (Department)
+            GELENEKSEL VE MODAL MÜZİK ANASANAT DALI (ArtDiscipline)
+            GENEL MÜZİKOLOJİ ANASANAT DALI (ArtDiscipline)
+        SAHNE SANATLARI BÖLÜMÜ (Department)
+            BALE ANASANAT DALI (ArtDiscipline)
+            OPERA ANASANAT DALI (ArtDiscipline)
+```
+
+You can navigate your way between departments with `parent`, `root`, `ancestors`, `children`, `siblings`, `subtree` and `descendants` methods.
+
+### parent
+
+Let's take a look to **OPERA ANASANAT DALI (ArtDiscipline)**. `parent` will return you the parent unit:
+
+```ruby
+> ArtDiscipline.find(56).parent
+```
+
+will return you this:
+
+```
+ONDOKUZ MAYIS ÜNİVERSİTESİ (University)
+    19 MAYIS SAMSUN DEVLET KONSERVATUVARI (Academy)
+        MÜZİK BÖLÜMÜ (Department)
+            GELENEKSEL TÜRK MÜZİKLERİ ANABİLİM DALI (ScienceDiscipline)
+            KOMPOZİSYON VE ORKESTRA ŞEFLİĞİ ANASANAT DALI (ArtDiscipline)
+            ÜFLEMELİ VE VURMALI ÇALGILAR ANASANAT DALI (ArtDiscipline)
+        MÜZİKOLOJİ BÖLÜMÜ (Department)
+            GELENEKSEL VE MODAL MÜZİK ANASANAT DALI (ArtDiscipline)
+            GENEL MÜZİKOLOJİ ANASANAT DALI (ArtDiscipline)
+        **SAHNE SANATLARI BÖLÜMÜ (Department)**
+            BALE ANASANAT DALI (ArtDiscipline)
+            OPERA ANASANAT DALI (ArtDiscipline)
 ```
