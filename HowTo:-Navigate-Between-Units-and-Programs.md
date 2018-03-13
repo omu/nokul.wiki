@@ -62,31 +62,31 @@ VocationalSchool.last
 Here is a tree-like department structure:
 
 ```
-ONDOKUZ MAYIS ÜNİVERSİTESİ (University)
-    19 MAYIS SAMSUN DEVLET KONSERVATUVARI (Academy)
-        MÜZİK BÖLÜMÜ (Department)
-            GELENEKSEL TÜRK MÜZİKLERİ ANABİLİM DALI (ScienceDiscipline)
-            KOMPOZİSYON VE ORKESTRA ŞEFLİĞİ ANASANAT DALI (ArtDiscipline)
-            ÜFLEMELİ VE VURMALI ÇALGILAR ANASANAT DALI (ArtDiscipline)
-        MÜZİKOLOJİ BÖLÜMÜ (Department)
-            GELENEKSEL VE MODAL MÜZİK ANASANAT DALI (ArtDiscipline)
-            GENEL MÜZİKOLOJİ ANASANAT DALI (ArtDiscipline)
-        SAHNE SANATLARI BÖLÜMÜ (Department)
-            BALE ANASANAT DALI (ArtDiscipline)
-            OPERA ANASANAT DALI (ArtDiscipline)
+Ondokuz Mayıs Üniversitesi [University]
+    19 Mayıs Samsun Devlet Konservatuvarı [Academy]
+        Müzik Bölümü [Department]
+            Geleneksel Türk Müzikleri Anabilim Dalı [ScienceDiscipline]
+            Kompozisyon ve Orkestra Şefliği Anasanat Dalı [ArtDiscipline]
+            Üflemeli ve Vurmalı Çalgılar Anasanat Dalı [ArtDiscipline]
+        Müzikoloji Bölümü [Department]
+            Geleneksel ve Modal Müzik Anasanat Dalı [ArtDiscipline]
+            Genel Müzikoloji Anasanat Dalı [ArtDiscipline]
+        Sahne Sanatları Bölümü [Department]
+            Bale Anasanat Dalı [ArtDiscipline]
+            Opera Anasanat Dalı [ArtDiscipline]
 ```
 
 You can navigate your way between departments with `parent`, `root`, `ancestors`, `children`, `siblings`, `subtree` and `descendants` methods.
 
 ### parent
 
-Let's take a look to **OPERA ANASANAT DALI**. `parent` will return you the parent unit:
+Let's take a look to **Opera Anasanat Dalı**. `parent` will return you the parent unit:
 
 ```ruby
 ArtDiscipline.find(56).parent
 ```
 
-will return you **SAHNE SANATLARI BÖLÜMÜ**.
+will return you **Sahne Sanatları Bölümü**.
 
 ### root
 
@@ -94,7 +94,7 @@ will return you **SAHNE SANATLARI BÖLÜMÜ**.
 ArtDiscipline.find(56).root
 ```
 
-will return you **19 MAYIS SAMSUN DEVLET KONSERVATUVARI**.
+will return you **19 Mayıs Samsun Devlet Konservatuvarı**.
 
 ### ancestors
 
@@ -105,6 +105,6 @@ ArtDiscipline.find(56).root
 will return you an array:
 
 ```
-19 MAYIS SAMSUN DEVLET KONSERVATUVARI
-    SAHNE SANATLARI BÖLÜMÜ
+19 Mayıs Samsun Devlet Konservatuvarı
+    Sahne Sanatları Bölümü
 ```
