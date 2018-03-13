@@ -1,1 +1,1 @@
-`Unit` model uses `Single Table Inheritance (STI)` and `[ancestry](https://github.com/stefankroes/ancestry)`
+`Unit` model uses `Single Table Inheritance (STI)` and [ancestry](https://github.com/stefankroes/ancestry)
