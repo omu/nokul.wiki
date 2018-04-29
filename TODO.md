@@ -1,4 +1,4 @@
--[ ] We may not need descendants method! Stackoverflow.
+- [ ] We may not need descendants method! Stackoverflow.
 - Fix codacy error.
 - Write tests for Unit model.
 - Check referanslar.rake and check yoksis_response model.
