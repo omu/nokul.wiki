@@ -1,10 +1,10 @@
 - [ ] We may not need descendants method! Stackoverflow.
-- Fix codacy error.
-- Write tests for Unit model.
-- Check referanslar.rake and check yoksis_response model.
-- Write tests for yoksis_response model.
-- Completely rewrite User models. Write tests for them.
-- Update README.md
-- Update Wiki pages.
-- Add 'how to navigate' documentation to repo.
-- Generate views and controllers for what we have so far.
+- [ ] Fix codacy error.
+- [ ] Write tests for Unit model.
+- [ ] Check referanslar.rake and check yoksis_response model.
+- [ ] Write tests for yoksis_response model.
+- [ ] Completely rewrite User models. Write tests for them.
+- [ ] Update README.md
+- [ ] Update Wiki pages.
+- [ ] Add 'how to navigate' documentation to repo.
+- [ ] Generate views and controllers for what we have so far.
