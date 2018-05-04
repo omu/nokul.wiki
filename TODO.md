@@ -11,6 +11,7 @@ TODO LIST =>
 
 UNIT İŞLERİ =>
 
+- CSV'den import task'i de patlamış olmalı. Onu da fixle.
 - Sildiğim concern'lerin çağrıldığı yerler var, onları düzelt.
 - Birimleri de API'dan getirelim.
 - Referanslar endpoint'inde ki diğer işler içinde kodlar yazılacak.
