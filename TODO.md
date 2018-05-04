@@ -12,6 +12,7 @@ TODO LIST =>
 UNIT İŞLERİ =>
 
 - Sildiğim concern'lerin çağrıldığı yerler var, onları düzelt.
+- Birimleri de API'dan getirelim.
 - Referanslar endpoint'inde ki diğer işler içinde kodlar yazılacak.
 - getIdariBirimler tüm birimleri veriyor. OMU ID: 121946. Yada ID'leri sistemdeki üniversitelerden alsa daha mantıklı!
 - İlçeleri de YÖKSİS'ten alalım, locations altına ilçe oluştur.
