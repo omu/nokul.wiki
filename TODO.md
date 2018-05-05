@@ -1,6 +1,5 @@
 TODO LIST =>
 
-- [ ] unit'in testleri değişti. yeni gelen reference'le alakalı şeyleri de gir ve genel bir kontrol et.
 - [ ] yoksis_response modeli için testleri yaz.
 - [ ] CSV'den import task'i de patlamış olmalı. Onu da fixle.
 - [ ] Birimleri de API'dan getirelim.
