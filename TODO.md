@@ -4,6 +4,14 @@ USER =>
 
 - [ ] Completely rewrite User models. Write tests for them.
 - [ ] Unit'te ki has_many responsibles kaldırılacak.
+- [ ] User modelini geliştir
+- [ ] Kimlik modelinin geliştirilmesi
+- [ ] Adres modelini geliştir
+- [ ] İdari görevler modelini geliştir
+- [ ] Akademik görevler modelini geliştir
+- [ ] View leri oluştur
+- [ ] Öğrenci modelini geliştir
+- [ ] Akademik personel modelini geliştir
 
 ***
 
