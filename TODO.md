@@ -27,11 +27,3 @@ OTHER =>
 SYSTEM TASKS =>
 
 - [ ] YOKSIS'ten birimlerde değişiklik var mı düzenli kontrol et. whenever + activejob.
-
-***
-
-UNITS =>
-
-- [ ] Akademik birimleri de API'dan getirelim. v4 endpoint'leri yazılacak.
-- [ ] Yine de CSV'den import task'i dursun, lazım olacaktır, onu da fixle.
-- [ ] getIdariBirimler bazı birimleri veriyor ama sağlıklı değil gibi, Oğuz bakacak.
