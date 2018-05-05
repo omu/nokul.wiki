@@ -11,15 +11,9 @@ USER =>
 - [ ] Adres modelini geliştir
 - [ ] İdari görevler modelini geliştir
 - [ ] Akademik görevler modelini geliştir
-- [ ] View leri oluştur
+- [ ] View'ları ve controller'ları oluştur
 - [ ] Öğrenci modelini geliştir
 - [ ] Akademik personel modelini geliştir
-
-***
-
-VIEWS AND CONTROLLERS =>
-
-- [ ] Generate views and controllers for what we have so far.
 
 ***
 
@@ -27,8 +21,6 @@ OTHER =>
 
 - [ ] Update README.md
 - [ ] Update Wiki pages.
-- [ ] Tayga ve sprint işlerini kontrol et.
-- [ ] Tüm işleri commitleri tayga'ya gir.
 
 ***
 
