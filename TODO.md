@@ -1,9 +1,10 @@
-TODO LIST =>
+UNITS =>
 
-- [ ] Birimleri de API'dan getirelim. v4 endpoint'leri yazılacak.
-- [ ] getIdariBirimler tüm birimleri veriyor. OMU ID: 121946. Yada ID'leri sistemdeki üniversitelerden alsa daha mantıklı!
+- [ ] Akademik birimleri de API'dan getirelim. v4 endpoint'leri yazılacak.
+- [ ] Yine de CSV'den import task'i dursun, lazım olacaktır, onu da fixle.
+- [ ] getIdariBirimler bazı birimleri veriyor ama sağlıklı değil gibi, Oğuz bakacak.
+
 - [ ] İlçeleri de YÖKSİS'ten alalım, locations altına ilçe oluştur.
-- [ ] CSV'den import task'i de patlamış olmalı. Onu da fixle.
 - [ ] YOKSIS'ten birimlerde değişiklik var mı düzenli kontrol edebilmek için gereken servisleri ve background job'u yaz.
 - [ ] Completely rewrite User models. Write tests for them.
 - [ ] Update README.md
