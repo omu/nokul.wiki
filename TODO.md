@@ -1,6 +1,6 @@
 TODO LIST =>
 
-- [ ] Birimleri de API'dan getirelim.
+- [ ] Birimleri de API'dan getirelim. v4 endpoint'leri yazılacak.
 - [ ] getIdariBirimler tüm birimleri veriyor. OMU ID: 121946. Yada ID'leri sistemdeki üniversitelerden alsa daha mantıklı!
 - [ ] İlçeleri de YÖKSİS'ten alalım, locations altına ilçe oluştur.
 - [ ] CSV'den import task'i de patlamış olmalı. Onu da fixle.
