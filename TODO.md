@@ -1,6 +1,5 @@
 TODO LIST =>
 
-- [ ] yoksis_response modeli için testleri yaz.
 - [ ] CSV'den import task'i de patlamış olmalı. Onu da fixle.
 - [ ] Birimleri de API'dan getirelim.
 - [ ] getIdariBirimler tüm birimleri veriyor. OMU ID: 121946. Yada ID'leri sistemdeki üniversitelerden alsa daha mantıklı!
