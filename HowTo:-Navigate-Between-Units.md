@@ -1,6 +1,6 @@
 # Unit Model Structure
 
-`Unit` model uses `Single Table Inheritance (STI)` and [ancestry](https://github.com/stefankroes/ancestry) together.
+`Unit` model uses [ancestry](https://github.com/stefankroes/ancestry).
 
 **Children classes of Unit model** can be listed as follows:
 
