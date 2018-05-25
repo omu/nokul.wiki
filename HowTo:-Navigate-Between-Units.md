@@ -42,18 +42,9 @@ Ondokuz Mayıs Üniversitesi [University]
 - Return **all records of a unit type**:
 
 ```ruby
-University.all
-Faculty.all
-Department.all
-...
-```
-
-Or you can keep communicating with the Unit model:
-
-```ruby
-Unit.universities
-Unit.faculties
-Unit.departments
+Unit.university.all
+Unit.faculty.all
+Unit.department.all
 ...
 ```
 
@@ -62,7 +53,7 @@ You can navigate your way between units with `parent`, `root`, `ancestors`, `chi
 ### parent
 
 ```ruby
-art_discipline = ArtDiscipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
+art_discipline = Unit.art_discipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
 art_discipline.parent
 ```
 
@@ -80,7 +71,7 @@ Ondokuz Mayıs Üniversitesi [University]
 ### root
 
 ```ruby
-art_discipline = ArtDiscipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
+art_discipline = Unit.art_discipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
 art_discipline.root
 ```
 
@@ -98,7 +89,7 @@ will return the root unit:
 ### ancestors
 
 ```ruby
-art_discipline = ArtDiscipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
+art_discipline = Unit.art_discipline.first # Kompozisyon Ve Orkestra Şefliği Anasanat Dalı
 art_discipline.ancestors
 ```
 
@@ -116,7 +107,7 @@ will return an array of parents:
 ### children
 
 ```ruby
-academy = Academy.find(114) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy = Unit.academy.first # 19 Mayıs Samsun Devlet Konservatuvarı
 academy.children
 ```
 
@@ -158,7 +149,7 @@ Ondokuz Mayıs Üniversitesi [University]
 ### subtree
 
 ```ruby
-academy = Academy.find(114) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy = Unit.academy.first # 19 Mayıs Samsun Devlet Konservatuvarı
 academy.subtree
 ```
 
@@ -179,7 +170,7 @@ Ondokuz Mayıs Üniversitesi [University]
 ### descendants
 
 ```ruby
-academy = Academy.find(43) # 19 Mayıs Samsun Devlet Konservatuvarı
+academy = Unit.academy.first # 19 Mayıs Samsun Devlet Konservatuvarı
 academy.descendants
 ```
 
@@ -202,18 +193,17 @@ See [ancestry](https://github.com/stefankroes/ancestry) document for more detail
 - Return **all sub-units** (faculties, departments, disciplines, everything) of another unit:
 
 ```ruby
-University.last.descendants.units
-Faculty.last.descendants.departments
-Department.last.descendants.undergraduate_programs
+Unit.university.first.descendants.units
+Unit.faculty.last.descendants.departments
+Unit.department.last.descendants.undergraduate_programs
 ...
 ```
 
 - You can also directly communicate with children classes such as Faculty and Department:
 
 ```ruby
-Faculty.all
-ResearchCenter.find_by(yoksis_id: 12345)
-Department.find_by(status: 1)
-VocationalSchool.last
+Unit.faculty
+Unit.research_center.find_by(yoksis_id: 12345)
+Unit.department.find_by(status: 1)
 ...
 ```
