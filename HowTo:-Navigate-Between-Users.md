@@ -46,20 +46,18 @@ roktas.duties.first.positions.create(administrative_function: mudur_yard)
 **All valid queries:**
 
 ```ruby
-serhat.duties
-serhat.duties.tenure # tenure duties
-serhat.duties.temporary # temporary duties
-serhat.units
-serhat.units.department
-serhat.units.research_centers
-serhat.employees
-serhat.employees.active
-uzem.employees
-uzem.students
-bote_yl.students
-serhat.positions
-uzem.positions
-serhat.administrative_functions
-uzem.administrative_functions
-baum.administrative_functions
+serhat.duties # tüm görevler
+serhat.duties.tenure # kadrolu ifa ettiği tüm görevler
+serhat.duties.temporary # geçici görevlendirmeyle ifa ettiği tüm görevler
+serhat.units # görevli olduğu tüm birimler
+serhat.units.department # görevli olduğu tüm bölümler
+serhat.units.research_centers # görevli olduğu araştırma merkezleri
+serhat.employees # tüm personellikleri
+serhat.employees.active # aktif tüm personellikleri
+uzem.employees # uzem'in tüm personelleri
+uzem.eployees.active # uzem'in aktif tüm personelleri
+uzem.students # uzem'in tüm öğrencileri
+bote_yl.students # böte yüksek lisans'ın tüm öğrencileri
+serhat.administrative_functions # tüm yönetici pozisyonları
+uzem.administrative_functions # uzem'de bulunan tüm yönetici pozisyonları
 ```
