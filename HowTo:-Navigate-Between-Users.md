@@ -45,6 +45,7 @@ roktas.duties.first.positions.create(administrative_function: mudur_yard)
 
 **All valid queries:**
 
+```ruby
 serhat.duties
 serhat.duties.tenure # tenure duties
 serhat.duties.temporary # temporary duties
@@ -61,3 +62,4 @@ uzem.positions
 serhat.administrative_functions
 uzem.administrative_functions
 baum.administrative_functions
+```
