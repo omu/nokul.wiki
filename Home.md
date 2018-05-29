@@ -1,6 +1,7 @@
 ## HowTo
 
 * [HowTo: Navigate Between Units](https://github.com/omu/nokul/wiki/HowTo:-Navigate-Between-Units)
+* [HowTo: Navigate Between Users](https://github.com/omu/nokul/wiki/HowTo:-Navigate-Between-Users)
 
 ## StyleGuide
 
