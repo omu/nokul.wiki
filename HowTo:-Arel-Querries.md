@@ -25,3 +25,7 @@ Arel::WindowPredications
 ```
 
 call them with `.instance_methods` or simply refer to: https://www.rubydoc.info/github/rails/arel/master/Arel/
+
+## References
+
+- https://jacopretorius.net/2016/09/the-mimimum-arel-every-rails-developer-should-know.html
