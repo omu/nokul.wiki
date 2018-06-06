@@ -7,7 +7,7 @@
 
 ### Technical
 
-* [HowTo: Arel Queries](https://github.com/omu/nokul/wiki/HowTo:-Arel)
+* [HowTo: Arel Queries](https://github.com/omu/nokul/wiki/HowTo:-Arel-Queries)
 
 ## StyleGuide
 
