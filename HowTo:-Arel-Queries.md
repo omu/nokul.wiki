@@ -29,3 +29,4 @@ call them with `.instance_methods` or simply refer to: https://www.rubydoc.info/
 ## References
 
 - https://jacopretorius.net/2016/09/the-mimimum-arel-every-rails-developer-should-know.html
+- https://www.calebwoods.com/2015/08/11/advanced-arel-cheat-sheet/
