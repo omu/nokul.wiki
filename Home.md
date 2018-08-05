@@ -9,8 +9,9 @@
 
 * [HowTo: Arel Queries](https://github.com/omu/nokul/wiki/HowTo:-Arel-Queries)
 
-## StyleGuide
+## Guides
 
+* [DeveloperGuide: Development Kit](https://github.com/omu/nokul/wiki/DeveloperGuide:-Development-Kit)
 * [StyleGuide:ActiveRecord:Validations](https://github.com/omu/nokul/wiki/StyleGuide:-ActiveRecord:-Validations)
 
 ## Diğerleri
