@@ -8,7 +8,7 @@ Uygulama kökünde bulunan `credentials.yml.enc` dosyasını açabilmek için (g
 
 ## VPN
 
-Harici servisler yalnızca BAUM-VPN'e açıktır. Geliştirme yaparken ihtiyaç duyacağınız bu servisleri kullanmak için BAUM-VPN'e bağlı olmalısınız.
+Harici servisler yalnızca BAUM-VPN'e açıktır. Geliştirme yaparken ihtiyaç duyacağınız bu servisleri kullanmak için BAUM-VPN'e bağlı olmalısınız. VPN erişimi için [sistem grubu](https://github.com/orgs/omu/teams/ops) ile iletişime geçin.
 
 - Öncelikle openvpn'i kurun:
 
