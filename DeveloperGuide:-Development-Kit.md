@@ -59,3 +59,5 @@ gibi.
 ssh op@193.140.28.240
 dokku enter nokul web
 ```
+
+Şimdilik hepsi bu :champagne:.
