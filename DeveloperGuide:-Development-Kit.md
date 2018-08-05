@@ -1,8 +1,20 @@
-# Master Key
+## Keepass
 
+BAUM sırları ortak çalışılan bir keepass kopyasında tutulmaktadır. Bu alana erişim için [sistem grubu](https://github.com/orgs/omu/teams/ops) ile iletişime geçebilirsiniz.
 
+## Master Key
 
-# VPN
+Uygulama kökünde bulunan `credentials.yml.enc` dosyasını açabilmek için (geliştirme yaparken açmanız gerekli) bir `master.key`'e ihtiyacınız olacak. Bu anahtar dosyasına BAUM keepass hesabından erişilebilir.
+
+## VPN
+
+Harici servisler yalnızca BAUM-VPN'e açıktır. Geliştirme yaparken ihtiyaç duyacağınız bu servisleri kullanmak için BAUM-VPN'e bağlı olmalısınız.
+
+- Öncelikle openvpn'i kurun:
+
+```
+sudo apt-get install openvpn
+```
 
 - VPN'i başlatın:
 
@@ -15,10 +27,17 @@ sudo openvpn --config some_file.ovpn
 ```bash
 curl ifconfig.co
 ```
+Herşey yolunda gittiyse VPN'e bağlandıktan sonra şu mesajı görmelisiniz:
 
-# Dokku
+```
+Mon Aug  6 00:16:08 2018 Initialization Sequence Completed
+```
 
-## dokku-cli ile (tercih edilen)
+## Dokku
+
+Nadiren dahi olsa uygulamanın deploy edildiği makinaya operatör olarak erişmeniz gerekebilir. Makinaya erişim sağlamadan önce **geçerli bir sebebiniz** olduğundan emin olun. Ne yaptığınızdan emin değilseniz [sistem grubu](https://github.com/orgs/omu/teams/ops) ile iletişime geçin. Dokku instance'ına erişmenin sıkça kullanılan iki yolu vardır.
+
+### 1) dokku-cli ile (tercih edilen)
 
 ```
 gem install dokku-cli
@@ -34,7 +53,7 @@ dokku run rake some_namespace:some_rake_task --remote=beta
 
 gibi.
 
-## Operatör olarak
+### 2) Operatör olarak
 
 ```
 ssh op@193.140.28.240
