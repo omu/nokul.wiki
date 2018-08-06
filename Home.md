@@ -11,7 +11,7 @@
 
 ## Guides
 
-* [DeveloperGuide: Development Kit](https://github.com/omu/nokul/wiki/DeveloperGuide:-Development-Kit)
+* [DeveloperGuide: Developer Kit](https://github.com/omu/nokul/wiki/DeveloperGuide:-Developer-Kit)
 * [StyleGuide:ActiveRecord:Validations](https://github.com/omu/nokul/wiki/StyleGuide:-ActiveRecord:-Validations)
 
 ## Diğerleri
