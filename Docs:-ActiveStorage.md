@@ -7,7 +7,7 @@ Rails 5.2 ile gelen ActiveStorage özelliği, dosyaları Amazon S3, Google Cloud
 
 `rails active_storage:install`
 
-Bu çalıştırılan kod `active_storage_blobs` ve `active_storage_attachments` tablolarını oluşturan bir migrate dosyası ve servis konfigürasyonları için config altında **storage.yml** dosyası oluşturur.
+Bu çalıştırılan komut `active_storage_blobs` ve `active_storage_attachments` tablolarını oluşturan bir migrate dosyası ve servis konfigürasyonları için config altında **storage.yml** dosyası oluşturur.
 
 <p align="center"><img src="http://drive.google.com/uc?export=view&id=1_yLpznYWjIT29iiWDXgKgd3zEXW8gdR2"/></p>
 
